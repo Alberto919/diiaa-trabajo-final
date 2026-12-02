@@ -24,7 +24,7 @@ diseño están en el informe técnico y en la sección 15 del notebook.
 ## Cómo correrlo
 
 1. Abrir el notebook en Colab:
-   [`corte_b/02_fragmentacion_y_baseline.ipynb`](https://colab.research.google.com/github/Alberto919/diiaa-trabajo-final/blob/master/corte_b/02_fragmentacion_y_baseline.ipynb).
+   [`corte_b/trabajo_final.ipynb`](https://colab.research.google.com/github/Alberto919/diiaa-trabajo-final/blob/master/corte_b/trabajo_final.ipynb).
 2. `Runtime → Run all`. No hace falta clave ni GPU. El notebook descarga de este repositorio la
    instantánea del Digesto (verifica cada archivo con su SHA-256), el conjunto de evaluación y las 180
    respuestas guardadas, y recalcula todas las métricas. Los 70 controles automáticos tienen que dar
@@ -42,7 +42,7 @@ diseño están en el informe técnico y en la sección 15 del notebook.
 |---|---|
 | `corte_a/01_preparacion_corpus.ipynb` | Primera entrega: adquisición, extracción, limpieza, EDA, duplicados y entidades |
 | `corte_a/fuente_digesto/` | Instantánea del Digesto del 10/11/2026: 13 normas, 8 fichas y el manifiesto con la huella SHA-256 de cada archivo |
-| `corte_b/02_fragmentacion_y_baseline.ipynb` | El sistema completo, de la descarga a la interfaz (secciones 1 a 16), ejecutado en Colab |
+| `corte_b/trabajo_final.ipynb` | El sistema completo, de la descarga a la interfaz (secciones 1 a 16), ejecutado en Colab |
 | `corte_b/conjunto_evaluacion.csv` | Las 36 preguntas de evaluación, con su respuesta esperada y su evidencia |
 | `corte_b/respuestas_generacion.jsonl` | Las 180 respuestas de los dos modelos, con el modelo, la fecha, el prompt y los fragmentos usados |
 | `corte_a/diagramas/`, `corte_b/diagramas/` | Diagramas de flujo de cada sección del notebook |
