@@ -50,7 +50,7 @@ notebook.
 | `notebook/conjunto_evaluacion.csv` | Las 36 preguntas de evaluación, con su respuesta esperada y su evidencia |
 | `notebook/respuestas_generacion.jsonl` | Las 324 respuestas de los dos modelos, con el modelo, la fecha, el prompt y los fragmentos usados |
 | `notebook/diagramas/` | Diagramas de flujo de cada sección del notebook |
-| `informe/informe_tecnico.docx` | Informe técnico |
+| `informe/informe_tecnico.pdf` | Informe técnico (la versión de entrega; el `.docx` es su fuente) |
 | `presentacion/demo-day.pptx` | Presentación del Demo Day |
 | `figuras/` | Los gráficos del informe y de la presentación, en alta resolución |
 
