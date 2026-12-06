@@ -45,7 +45,7 @@ notebook.
 
 | Ruta | Qué es |
 |---|---|
-| `notebook/trabajo_final.ipynb` | El sistema completo, de la descarga a la interfaz (secciones 1 a 16), ejecutado en Colab el 2/12/2026 |
+| `notebook/trabajo_final.ipynb` | El sistema completo, de la descarga a la interfaz (secciones 1 a 16), ejecutado en Colab el 5/12/2026 |
 | `notebook/fuente_digesto/` | Instantánea del Digesto del 10/11/2026: 13 normas, 8 fichas y el manifiesto con la huella SHA-256 de cada archivo |
 | `notebook/conjunto_evaluacion.csv` | Las 36 preguntas de evaluación, con su respuesta esperada y su evidencia |
 | `notebook/respuestas_generacion.jsonl` | Las 324 respuestas de los dos modelos, con el modelo, la fecha, el prompt y los fragmentos usados |
